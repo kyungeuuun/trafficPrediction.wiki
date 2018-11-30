@@ -48,18 +48,18 @@
 * Convolution details: Default Same padding, Strides(1,1), Kernel initializer 'glorot_uniform'
 * Pooling (on/off): Default On
 * Pooling size: Default (2,2) max-pooling
- * **범위 확인필요**
+  * **범위 확인필요**
 * Kernel size for the convolution part: Default (3,3)
- * **범위 확인필요**
+  * **범위 확인필요**
 * The number of LSTM layers: Default 1
- * **범위 확인필요**
+  * **범위 확인필요**
 * LSTM units: Default 128
- * **범위 확인필요**
+  * **범위 확인필요**
 * Activation function for the LSTM part: Default tanh
- * **범위 확인필요**
+  * **범위 확인필요**
 * FC layer units (right after LSTM part): Default 1
- * **범위 확인필요**
+  * **범위 확인필요**
 * The number of FC layers (last part): Default 20
- * **범위 확인필요**
+  * **범위 확인필요**
 * (If the number of FC layers is two,) FC layer units (last layer): Default X
- * *무슨 뜻인지???*
+  * *무슨 뜻인지???*
