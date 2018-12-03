@@ -22,6 +22,7 @@
 
 ### Fixed (not be changed)
 * Normalization: Raw scale (All speed values will not be normalized.)
+  * *해당 변수 normalization_opt의 type과 value 가 불 명확 (string or integer?)*
 * Trajectory/Coordinates: All (Known coordinates are connected by linear interpolation.)
 
 ### Should be tuned (go HPO!); Related with DNN architecture
